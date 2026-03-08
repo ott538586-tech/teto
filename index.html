@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منظم الوقت الذكي</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- أيقونة للموقع (اختياري) -->
+    <link rel="icon" type="image/png" href="https://img.icons8.com/color/48/000000/clock--v1.png">
+</head>
+<body>
+    <header class="main-header">
+        <h1>⏰ منظم الوقت الذكي</h1>
+        <p>نظم يومك بذكاء وحقق أهدافك</p>
+    </header>
+
+    <main class="container">
+        <!-- بطاقة الساعة والتاريخ -->
+        <section class="card clock-card">
+            <div class="clock" id="liveClock"></div>
+            <div class="date" id="liveDate"></div>
+        </section>
+
+        <!-- نموذج إضافة مهمة -->
+        <section class="card add-task-card">
+            <h2>➕ أضف مهمة جديدة</h2>
+            <form id="taskForm">
+                <div class="form-group">
+                    <label for="taskTitle">عنوان المهمة</label>
+                    <input type="text" id="taskTitle" placeholder="مثال: مراجعة التقرير" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="taskTime">الوقت (اختياري)</label>
+                        <input type="time" id="taskTime">
+                    </div>
+                    <div class="form-group">
+                        <label for="taskPriority">الأولوية</label>
+                        <select id="taskPriority">
+                            <option value="عادية">عادية</option>
+                            <option value="مهمة">مهمة</option>
+                            <option value="عاجلة">عاجلة</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">إضافة المهمة</button>
+            </form>
+        </section>
+
+        <!-- فلتر المهام -->
+        <section class="card filter-card">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="active">نشطة</button>
+                <button class="filter-btn" data-filter="completed">منتهية</button>
+            </div>
+        </section>
+
+        <!-- قائمة المهام -->
+        <section class="card tasks-card">
+            <h2>📋 مهام اليوم</h2>
+            <div id="tasksContainer" class="tasks-list">
+                <!-- سيتم إدراج المهام هنا عبر JavaScript -->
+            </div>
+            <div id="emptyMessage" class="empty-message">لا توجد مهام حالياً. أضف مهمة جديدة!</div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>جميع الحقوق محفوظة &copy; 2025 - منظم الوقت الذكي</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
